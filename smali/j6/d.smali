@@ -1,0 +1,31 @@
+.class public final Lj6/d;
+.super Ljava/lang/Object;
+.source "r8-map-id-96d7303dc1acd33f29b78cb7ada06b43a895a6a5a61c153f991268473f198b4c"
+
+
+# instance fields
+.field public final a:J
+
+.field public final b:Lj6/c;
+
+
+# direct methods
+.method public constructor <init>(JLj6/c;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    iput-wide p1, p0, Lj6/d;->a:J
+
+    .line 5
+    .line 6
+    iput-object p3, p0, Lj6/d;->b:Lj6/c;
+
+    .line 7
+    .line 8
+    return-void
+.end method

@@ -1,0 +1,63 @@
+.class public final Lcom/google/android/gms/internal/ads/mj1;
+.super Lcom/google/android/gms/internal/ads/qk1;
+.source "r8-map-id-96d7303dc1acd33f29b78cb7ada06b43a895a6a5a61c153f991268473f198b4c"
+
+
+# instance fields
+.field public final y:Lcom/google/android/gms/internal/ads/nj1;
+
+.field public final z:Lcom/google/android/gms/internal/ads/in0;
+
+
+# direct methods
+.method public constructor <init>(Lcom/google/android/gms/internal/ads/nj1;Lcom/google/android/gms/internal/ads/in0;)V
+    .locals 1
+
+    .line 1
+    const/16 v0, 0xf
+
+    .line 2
+    .line 3
+    invoke-direct {p0, v0}, Lcom/google/android/gms/internal/ads/gr;-><init>(I)V
+
+    .line 4
+    .line 5
+    .line 6
+    iput-object p1, p0, Lcom/google/android/gms/internal/ads/mj1;->y:Lcom/google/android/gms/internal/ads/nj1;
+
+    .line 7
+    .line 8
+    iput-object p2, p0, Lcom/google/android/gms/internal/ads/mj1;->z:Lcom/google/android/gms/internal/ads/in0;
+
+    .line 9
+    .line 10
+    return-void
+.end method
+
+
+# virtual methods
+.method public final synthetic a0()Lcom/google/android/gms/internal/ads/rk1;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/gms/internal/ads/mj1;->y:Lcom/google/android/gms/internal/ads/nj1;
+
+    .line 2
+    .line 3
+    return-object v0
+.end method
+
+.method public final h()Lcom/google/android/gms/internal/ads/r91;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/gms/internal/ads/mj1;->y:Lcom/google/android/gms/internal/ads/nj1;
+
+    .line 2
+    .line 3
+    iget-object v0, v0, Lcom/google/android/gms/internal/ads/nj1;->y:Lcom/google/android/gms/internal/ads/lj1;
+
+    .line 4
+    .line 5
+    return-object v0
+.end method

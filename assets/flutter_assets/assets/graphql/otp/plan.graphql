@@ -1,0 +1,64 @@
+query PlanTrip(
+  $fromPlace: String!,
+  $toPlace: String!,
+  $date: String!,
+  $time: String!,
+  $arriveBy: Boolean,
+  $wheelchair: Boolean,
+  $locale: String,
+  $transportModes: [TransportMode]
+) {
+  plan(
+    fromPlace: $fromPlace,
+    toPlace: $toPlace,
+    date: $date,
+    time: $time,
+    arriveBy: $arriveBy,
+    wheelchair: $wheelchair,
+    locale: $locale,
+    transportModes: $transportModes
+  ) {
+    itineraries {
+      duration
+      walkTime
+      waitingTime
+      startTime
+      endTime
+      legs {
+        mode
+        duration
+        route {
+          shortName
+          longName
+          color
+        }
+        legGeometry {
+          points
+          length
+        }
+        steps {
+          relativeDirection
+          absoluteDirection
+          distance
+          lat
+          lon
+        }
+        from {
+          name
+          lat
+          lon
+        }
+        to {
+          name
+          lat
+          lon
+        }
+        startTime
+        endTime
+        distance
+        appStopId
+        appTripFeedId
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+.class public interface abstract Lio/flutter/plugin/common/MethodChannel$Result;
+.super Ljava/lang/Object;
+.source "r8-map-id-96d7303dc1acd33f29b78cb7ada06b43a895a6a5a61c153f991268473f198b4c"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lio/flutter/plugin/common/MethodChannel;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x609
+    name = "Result"
+.end annotation
+
+
+# virtual methods
+.method public abstract error(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Object;)V
+.end method
+
+.method public abstract notImplemented()V
+.end method
+
+.method public abstract success(Ljava/lang/Object;)V
+.end method
